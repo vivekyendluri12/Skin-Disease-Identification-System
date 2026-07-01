@@ -1,0 +1,24 @@
+=======================================================
+FAIRNESS REPORT
+=======================================================
+
+Group A  (n=152):
+  Accuracy:         0.9868
+  Macro F1:         0.9690
+  FNR (Carcinoma):  0.0000
+
+Group B  (n=500):
+  Accuracy:         0.9640
+  Macro F1:         0.9622
+  FNR (Carcinoma):  0.0106
+
+Group C  (n=67):
+  Accuracy:         0.9851
+  Macro F1:         0.9925
+  FNR (Carcinoma):  0.0000
+
+───────────────────────────────────────────────────────
+DISPARITY SUMMARY:
+  F1 Disparity:       0.0303  (target < 0.08)
+  Accuracy Disparity: 0.0228  (target < 0.06)
+=======================================================
